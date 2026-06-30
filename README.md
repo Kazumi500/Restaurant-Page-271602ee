@@ -144,7 +144,7 @@ function setActiveNav(activePage) {
 
 ## 📸 Screenshots
 
-> *Coming soon — add your own screenshots here!*
+![web-screenshot](https://api.pikwy.com/web/6a43c3d400ad4e00503ab047.jpg)
 
 ---
 
